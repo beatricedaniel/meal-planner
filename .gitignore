@@ -5,8 +5,12 @@ __pycache__/
 .venv/
 .pytest_cache/
 
-# Secrets
+# Secrets and personal Claude context
 .env
+CLAUDE.local.md
+
+# Raw downloaded datasets (licence / size): only commit filtered subsets
+data/raw/
 
 # Local caches, traces, model outputs
 *.sqlite
