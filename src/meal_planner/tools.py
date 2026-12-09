@@ -5,9 +5,6 @@
 - evaluate_plan: scales recipes, computes total cost and time, and checks constraints.
 """
 
-from __future__ import annotations
-
-
 def search_recipes(query: str, filters: dict | None = None, k: int = 10) -> list[dict]:
     """Return up to k recipes matching the query and metadata filters."""
     raise NotImplementedError

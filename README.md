@@ -21,7 +21,14 @@ tests/              unit tests
 ## Setup
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
+python3.12 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest
+```
+
+Models run locally with [Ollama](https://ollama.com):
+
+```bash
+brew install ollama && brew services start ollama
+ollama pull qwen3:8b qwen3:14b nomic-embed-text
 ```
