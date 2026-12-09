@@ -1,0 +1,21 @@
+[project]
+name = "meal-planner"
+version = "0.1.0"
+description = "Lunch-box and soup planner using local LLMs (RAG + tool use), built to practise LLM evaluation."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
